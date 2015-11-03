@@ -1,8 +1,6 @@
 
+### Papers
 
-
-
-### Neural Network Fraud Dectection Papers
 #### Neural Network Predictor for Fraud Detection
 http://www.icofcs.org/2012/ICoFCS2012_10.pdf
 
